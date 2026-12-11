@@ -110,7 +110,7 @@
     const run = () => {
       const t0 = performance.now(), dur = 1100;
       const tick = (now) => {
-        const p = Math.min(1, (now - t0) / dur);
+        const p = Math.min(1, Math.max(0, (now - t0) / dur));
         const e = 1 - Math.pow(1 - p, 3);
         stats.forEach((s, i) => { if (targets[i]) s.textContent = String(Math.round(targets[i] * e)); });
         if (p < 1) requestAnimationFrame(tick);

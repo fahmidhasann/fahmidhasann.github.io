@@ -184,7 +184,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .more:hover { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 .more:hover::after { transform: translateX(3px) rotate(-45deg); }
 /* external: an arrow pointing up and out */
-.more.ext::after { border-width: .12em .12em 0 0; transform: none; margin-left: .35em; }
+.more.ext::after {
+  content: "\2197"; content: "\2197" / ""; width: auto; height: auto; border: 0; transform: none;
+  margin-left: .2em; font-size: .92em; line-height: 1;
+}
 .more.ext:hover::after { transform: translate(2px, -2px); }
 
 /* ---------- Global nav: brand · worlds · actions ---------- */

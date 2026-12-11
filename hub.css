@@ -86,7 +86,7 @@
 }
 .meet-head { max-width: 860px; margin-inline: auto; text-align: center; }
 .meet-head .eyebrow { margin-bottom: 14px; }
-.meet-head .lead { max-width: 36ch; margin: 22px auto 0; }
+.meet-head .lead { max-width: 36ch; margin: 22px auto 0; text-wrap: balance; }
 
 .meet-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
@@ -103,7 +103,7 @@
 }
 .meet-img { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-2); }
 .meet-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
-.meet-img-tall img { object-position: 50% 32%; }
+.meet-img-tall img { object-position: 50% 8%; }
 .meet-body { display: flex; flex-direction: column; gap: 6px; flex: 1; padding: 22px 24px 26px; }
 .meet-meta { font-size: 13px; font-weight: 600; letter-spacing: -.005em; }
 .meta-studio { color: var(--studio); }
@@ -129,7 +129,7 @@
 
 /* ---------- Say hello ---------- */
 .hello { padding: clamp(96px, 12vw, 168px) 0; text-align: center; }
-.hello .lead { max-width: 32ch; margin: 18px auto 0; }
+.hello .lead { max-width: 32ch; margin: 18px auto 0; text-wrap: balance; }
 .hello-actions {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 28px;
   margin-top: 34px;

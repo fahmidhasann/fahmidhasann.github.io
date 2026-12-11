@@ -90,6 +90,7 @@
 .l-section { padding: clamp(96px, 11vw, 160px) 0; }
 .band { background: var(--bg-2); }
 .l-head { max-width: 860px; margin: 0 auto clamp(48px, 6vw, 80px); text-align: center; }
+.l-head .lead { text-wrap: balance; }
 .l-head .eyebrow { margin-bottom: 14px; }
 .l-head .lead { max-width: 34ch; margin: 22px auto 0; }
 
