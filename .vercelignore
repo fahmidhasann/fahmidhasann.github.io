@@ -11,3 +11,7 @@
 AGENTS.md
 CLAUDE.md
 README.md
+
+# The Studio's videos (~870 MB) are served by GitHub Pages only.
+# vercel.json sends /studio/ to the GitHub Pages copy.
+studio/

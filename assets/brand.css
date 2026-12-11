@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Shared brand layer — Hub (/) and Lab (/lab/). The Studio
-   (video-editor-portfolio) keeps a COPY in its assets/: change both.
+   Shared brand layer — Hub (/), Lab (/lab/) and Studio (/studio/).
+   One file for all three: change it here only.
    Dec 2026 redesign: clean, Apple-like. System type (SF Pro on Apple
    devices, Inter elsewhere), near-white paper, generous space, one accent
    per world, motion only on transform / opacity.

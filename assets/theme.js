@@ -2,8 +2,7 @@
    All three live on fahmidhasann.github.io, so one localStorage key carries
    the choice between them. Light is the default for every visitor.
    Load this WITHOUT defer, right after <meta name="theme-color">, so the
-   theme is on <html> before the first paint (no flash). Keep the Studio's
-   copy (video-editor-portfolio/theme.js) identical. */
+   theme is on <html> before the first paint (no flash). */
 (function () {
   'use strict';
   var KEY = 'fh-theme';

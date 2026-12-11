@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/studio",
+      "destination": "https://fahmidhasann.github.io/studio/",
+      "permanent": false
+    },
+    {
+      "source": "/studio/:path*",
+      "destination": "https://fahmidhasann.github.io/studio/:path*",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

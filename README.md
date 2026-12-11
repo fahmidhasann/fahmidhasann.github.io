@@ -1,61 +1,56 @@
 # Fahmid Hasan — Portfolio
 
-A personal portfolio site available in two editions that share the same content:
+One repository for the whole site, served by GitHub Pages from the `main`
+branch root at **https://fahmidhasann.github.io/**.
 
-| Edition      | Path    | Description                                                  |
-| ------------ | ------- | ------------------------------------------------------------ |
-| **Classic**  | `/`     | Editorial layout with a particle hero and card carousels.      |
-| **Terminal** | `/v2/`  | Terminal/CRT-styled edition driven by a command prompt.        |
+| Part       | Path        | What it is                                                        |
+| ---------- | ----------- | ----------------------------------------------------------------- |
+| **Hub**    | `/`         | The front door: who I am, with one door to the Studio and one to the Lab. |
+| **Studio** | `/studio/`  | Films, client reels, motion design, explainers in Bangla, photographs.     |
+| **Lab**    | `/lab/`     | AI education, side projects, the journey, contact.                 |
+| Terminal   | `/v2/`      | An older terminal-style edition, kept as an easter egg.            |
 
-Visitors pick an edition on their first visit and the choice is remembered in
-`localStorage`, so returning visitors land on the edition they chose.
+## Layout
 
-## Tech
+```
+index.html  hub.css  hub.js     Hub
+lab/                            Lab (index.html, lab.css, lab.js)
+studio/                         Studio (index.html, studio.css, script.js, projects.js)
+  assets/                       Studio images and videos (HLS in assets/video/)
+  vendor/hls.min.js             Video playback library
+v2/                             Terminal edition
+assets/                         Shared by all three: brand.css, fx.js, theme.js,
+                                plus Hub and Lab images and the CV
+sitemap.xml  robots.txt
+```
 
-The published site is plain HTML, CSS, and JavaScript. **There is no build
-step** — the files in this repository are the files that get served. Third-party
-libraries (particles.js, GSAP, Font Awesome, Google Fonts) load from CDNs with
-Subresource Integrity hashes.
+`assets/brand.css`, `assets/fx.js` and `assets/theme.js` are the single copies
+used by the Hub, the Lab and the Studio. Change them in one place only.
 
-This repository carries no linters, tests, or CI — they were removed to keep it
-minimal. Verify changes by loading both editions in a browser and checking the
-console and Network tab. `git log` recovers the old tooling if you want it back.
+## Preview
 
-## Getting started
-
-Preview with any static file server:
+There is no build step. Serve the repository root:
 
 ```bash
 python3 -m http.server 4173     # http://127.0.0.1:4173
 ```
 
-Open `/` for the Classic edition and `/v2/` for the Terminal edition.
+Then open `/`, `/lab/` and `/studio/`.
 
-> **Note:** open it through a server, not by double-clicking `index.html`. The
-> edition redirect uses the absolute path `/v2/`, which over `file://` points at
-> the root of your disk instead of this folder.
+## Size
 
-## Layout
+GitHub Pages publishes at most 1 GB per site. The Studio's videos take most
+of that (about 870 MB in `studio/assets/video/`), so check the total before
+adding a video:
 
-```
-index.html            Classic edition markup
-styles.css            Classic edition styles
-script.js             Classic edition behaviour
-v2/                   Terminal edition (same three-file structure)
-assets/               Images and demo videos shared by both editions
-vercel.json           Security headers and asset caching
+```bash
+du -sh --exclude=.git .
 ```
 
-## Deployment
+## History
 
-Pushing to `main` deploys to Vercel automatically. `vercel.json` sets the
-security headers and long-lived caching for `/assets/*`.
+The Studio used to live in its own repo, `video-editor-portfolio`. Its full
+history was merged here under `studio/` in December 2026. The old repo now
+only redirects visitors to `/studio/`.
 
-To update the CV, replace `assets/fahmid-hasan-cv.pdf` with the new PDF
-(same file name) and push. That file is excluded from the long-lived cache,
-so visitors always download the latest version.
-
-## Contributing notes
-
-Conventions for adding projects, videos, and command-palette entries live in
-[AGENTS.md](AGENTS.md).
+More notes for coding agents are in [AGENTS.md](AGENTS.md).

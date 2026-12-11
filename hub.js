@@ -1,6 +1,6 @@
 /* Hub: send old one-page links (/#projects, /#videos …) to where that content lives now. */
 (() => {
-  const STUDIO = 'https://fahmidhasann.github.io/video-editor-portfolio/';
+  const STUDIO = 'https://fahmidhasann.github.io/studio/';
   const map = {
     hero: '/lab/', journey: '/lab/#journey', 'ai-education': '/lab/#ai-education',
     'side-projects': '/lab/#side-projects', projects: '/lab/#side-projects', contact: '/lab/#contact',

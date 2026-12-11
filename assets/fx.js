@@ -1,5 +1,5 @@
-/* Shared motion for the Hub and the Lab. The Studio (video-editor-portfolio)
-   keeps a COPY in its assets/: change both.
+/* Shared motion for the Hub, the Lab and the Studio (/studio/).
+   One file for all three: change it here only.
    - [data-reveal] elements ease in once when they enter the viewport.
    - [data-parallax="k"] drifts by k × its distance from the viewport centre.
    - [data-zoom] scales from .9 to 1 as it rises into view.
