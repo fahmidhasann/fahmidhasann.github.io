@@ -12,7 +12,7 @@
 }
 .intro .eyebrow { margin-bottom: clamp(12px, 1.6vw, 20px); }
 .hub .display { font-size: clamp(38px, 9.6vw, 104px); }
-.intro-lead { max-width: 30ch; margin: clamp(18px, 2.4vw, 28px) auto 0; }
+.intro-lead { max-width: 38ch; text-wrap: pretty; margin: clamp(18px, 2.4vw, 28px) auto 0; }
 
 /* ---------- The two doors ---------- */
 .doors {
