@@ -1,10 +1,9 @@
 /* ==========================================================================
-   Shared brand layer — Hub (/) and Lab (/lab/).
+   Shared brand layer — Hub (/) and Lab (/lab/). The Studio
+   (video-editor-portfolio) keeps a COPY in its assets/: change both.
    Dec 2026 redesign: clean, Apple-like. System type (SF Pro on Apple
    devices, Inter elsewhere), near-white paper, generous space, one accent
    per world, motion only on transform / opacity.
-   The Studio (video-editor-portfolio) keeps its own styles.css; the theme
-   key ('fh-theme') and the Hub · Studio · Lab switcher stay compatible.
    ========================================================================== */
 
 /* Light is the default; [data-theme="dim"] is the night version.
