@@ -258,7 +258,7 @@
         f.setAttribute('aria-invalid', String(bad));
         if (bad && !firstBad) firstBad = f;
       });
-      if (firstBad) { say('Please fill in your name, a valid email and a message.', 'error'); firstBad.focus(); return; }
+      if (firstBad) { say('Please add your name, a working email and a message.', 'error'); firstBad.focus(); return; }
       if (form.botcheck && form.botcheck.checked) return;
 
       const btn = form.querySelector('.form-submit');
@@ -270,9 +270,9 @@
         if (!res.ok || !data.success) throw new Error(data.message || 'Submission failed');
         form.reset();
         form.querySelectorAll('[aria-invalid]').forEach((f) => f.removeAttribute('aria-invalid'));
-        say("Message sent! I'll get back to you soon.", 'ok');
+        say("Thank you. Your message is on its way, and I'll write back soon.", 'ok');
       } catch {
-        say('Failed to send message. Please try emailing me directly.', 'error');
+        say("Sorry, that didn't go through. Please email me directly instead.", 'error');
       } finally {
         btn.disabled = false; form.setAttribute('aria-busy', 'false'); label.textContent = 'Send message';
       }
