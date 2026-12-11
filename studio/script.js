@@ -65,7 +65,7 @@
     const tall = all.filter((x) => !x.r.wide);
     explainers.innerHTML =
       wide.map(({ r, i }) => card(r, 'explainer', i, { cls: 'card-feature', cat: `Long-form${r.category ? ` · ${r.category}` : ''}` })).join('') +
-      `<div class="explainer-row">${tall.map(({ r, i }, k) => card(r, 'explainer', i, { cls: 'card-tall', d: k + 1 })).join('')}</div>`;
+      `<div class="explainer-row" data-reveal="fade">${tall.map(({ r, i }, k) => card(r, 'explainer', i, { cls: 'card-tall', d: k + 1 })).join('')}</div>`;
   }
 
   const track = document.getElementById('reels-track');

@@ -188,7 +188,7 @@ video.preview::-webkit-media-controls { display: none !important; }
   /* The rail sits outside .container and lines up with it: same gutter maths */
   --edge: max(var(--gutter), calc((100% - var(--max)) / 2));
   margin-top: 28px; padding: 4px var(--edge) 16px;
-  overflow-x: auto; overscroll-behavior-x: contain;
+  overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge);
   scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
@@ -351,12 +351,15 @@ video.preview::-webkit-media-controls { display: none !important; }
   /* Explainers become a swipeable row that runs to the screen edge */
   .explainer-row {
     grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: clamp(200px, 40vw, 260px);
-    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
     scrollbar-width: none; -webkit-overflow-scrolling: touch;
     margin-inline: calc(-1 * var(--gutter)); padding: 4px var(--gutter) 16px; scroll-padding-inline: var(--gutter);
   }
   .explainer-row::-webkit-scrollbar { display: none; }
   .explainer-row > .card { scroll-snap-align: start; }
+  /* Off-screen cards in the row are not revealed one by one: a card that
+     rose into place made the row taller and let it drift up and down */
+  .m-on .explainer-row > .card[data-reveal] { opacity: 1; transform: none; }
 
   .about-grid { grid-template-columns: 1fr; }
   .about-body { padding-top: 0; }

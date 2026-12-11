@@ -196,7 +196,7 @@
   /* The rail sits outside .container and lines up with it: same gutter maths */
   --edge: max(var(--gutter), calc((100% - var(--max)) / 2));
   margin-top: 28px; padding: 4px var(--edge) 16px;
-  overflow-x: auto; overscroll-behavior-x: contain;
+  overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge);
   scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
