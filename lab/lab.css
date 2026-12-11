@@ -105,7 +105,7 @@
 .m-on .journey.is-in::after { transform: none; }
 .journey-step { position: relative; }
 .journey-step::before {
-  content: ""; position: absolute; left: 0; top: -44px; width: 18px; height: 18px; border-radius: 50%;
+  content: ""; position: absolute; z-index: 1; left: 0; top: -44px; width: 18px; height: 18px; border-radius: 50%;
   background: var(--bg-2); border: 2px solid var(--accent);
 }
 .journey-now::before { background: var(--accent); box-shadow: 0 0 0 6px rgba(var(--accent-rgb), .18); }
@@ -348,9 +348,9 @@
   .lnav-menu {
     position: absolute; left: 0; right: 0; top: calc(100% + 1px);
     padding: 8px var(--gutter) 16px;
-    background: rgba(var(--paper-rgb), .94);
-    -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+    background: var(--bg);
     border-bottom: 1px solid var(--line);
+    box-shadow: 0 24px 40px -24px rgba(0, 0, 0, .18);
     opacity: 0; visibility: hidden; transform: translate3d(0, -8px, 0);
     transition: opacity .3s var(--ease), transform .45s var(--ease), visibility 0s .45s;
   }
